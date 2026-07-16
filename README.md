@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
@@ -18,3 +19,6 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # React
 >>>>>>> 468ad8046bfb743c49a7b2b6f3b1dc461538031f
+=======
+# portfolio
+>>>>>>> 7bcf610cbe00c17ecf7401675068462b4d1e0023
